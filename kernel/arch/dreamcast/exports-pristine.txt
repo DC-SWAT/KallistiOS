@@ -6,11 +6,27 @@
 # be needing something in here.
 
 include kos.h
+include dc/g1bus.h
 
 # G1 Bus
-g1_dma_in_progress
-g1_ata_mutex_lock
-g1_ata_mutex_unlock
+g1bus_init
+g1bus_shutdown
+g1bus_lock
+g1bus_unlock
+g1bus_timing_rom
+g1bus_timing_flash
+g1bus_timing_pio
+g1bus_timing_dma
+g1bus_dma_prepare
+g1bus_dma_begin
+g1bus_dma_start
+g1bus_dma_abort
+g1bus_dma_in_progress
+g1bus_dma_transferred
+g1bus_dma_handler_add
+g1bus_dma_handler_remove
+
+# ATA
 g1_ata_select_device
 g1_ata_read_chs
 g1_ata_write_chs
